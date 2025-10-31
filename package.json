@@ -1,0 +1,9 @@
+{
+	"name": "vue-lsp-provider",
+	"version": "3.1.2",
+	"description": "provides @vue/language-server",
+	"license": "MIT",
+	"dependencies": {
+		"@vue/language-server": "^3.1.2"
+	}
+}
